@@ -165,8 +165,8 @@ footer p { margin: 6px 0; max-width: 56em; }
 .phones { display: grid; grid-auto-flow: column; grid-auto-columns: calc((100% - 66px) / 3.4); gap: 22px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 4px 2px 18px; scrollbar-width: thin; scrollbar-color: #2a2a2e transparent; }
 .phones:focus-visible { outline: 2px solid var(--bright); outline-offset: 4px; border-radius: 12px; }
 .phone { margin: 0; scroll-snap-align: start; }
-.phone .frame { position: relative; aspect-ratio: 1206 / 2622; border-radius: 44px; padding: 9px; background: linear-gradient(160deg, #2c2c30, #111113); border: 1px solid rgba(255,255,255,0.13); box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
-.phone .frame img { width: 100%; height: 100%; object-fit: cover; border-radius: 36px; display: block; background: #060607; }
+.phone .frame { position: relative; border-radius: 44px; padding: 9px; background: linear-gradient(160deg, #2c2c30, #111113); border: 1px solid rgba(255,255,255,0.13); box-shadow: 0 30px 60px rgba(0,0,0,0.5); }
+.phone .frame img { width: 100%; height: auto; aspect-ratio: 640 / 1391; border-radius: 36px; display: block; background: #060607; }
 .phone figcaption { margin-top: 16px; font-size: 17px; line-height: 1.3; color: var(--text); }
 .phone figcaption .mono { display: block; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--bright); margin-bottom: 6px; }
 
